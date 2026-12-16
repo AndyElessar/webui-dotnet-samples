@@ -12,11 +12,11 @@
     "build": "npm run typecheck && npm run build:client:dist && webui build ./src --out ./dist/prod --plugin=webui"
   },
   "devDependencies": {
-    "@microsoft/webui": "3.1.2",
-    "typescript": "7.0.2",
-    "tsdown": "0.23.7"
+    "@microsoft/webui": "3.5.1",
+    "tsdown": "0.23.10",
+    "typescript": "7.0.2"
   },
   "dependencies": {
-    "@microsoft/webui-framework": "3.1.2"
+    "@microsoft/webui-framework": "3.5.1"
   }
 }

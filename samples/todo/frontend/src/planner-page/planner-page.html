@@ -25,7 +25,7 @@
   <section class="command-strip" aria-label="Planner controls">
     <label class="search-field">
       <span>Search board</span>
-      <input type="search" value="{{query}}" placeholder="Task, note, or fit" @input="{updateQuery(e)}" />
+      <input type="search" :value="{{query}}" placeholder="Task, note, or fit" @input="{updateQuery(e)}" />
     </label>
 
     <div class="segment-control" aria-label="Task filters">
